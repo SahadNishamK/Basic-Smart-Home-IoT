@@ -156,6 +156,3 @@ Basic-Smart-Home-Automation/
     └── smart-home-automation-circuit.png
 ```
 
-## License
-
-Add a license file if you want others to reuse, modify or distribute this project. Until a license is added, the repository is not explicitly granting reuse permissions.
